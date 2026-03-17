@@ -44,7 +44,6 @@ export default function PrescriptionModal({
     setSubmitting(true);
     setError("");
     
-    // Filter out empty medicines
     const validMedicines = medicines.filter(m => m.name.trim() !== "" && m.dosage.trim() !== "" && m.duration.trim() !== "");
     
     if (validMedicines.length === 0) {

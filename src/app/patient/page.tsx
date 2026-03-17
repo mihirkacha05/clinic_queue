@@ -27,7 +27,6 @@ export default function PatientDashboard() {
       setLoading(true);
       setError("");
       const data = await fetchApi("/appointments/my");
-      // Sort by date descending
       const sorted = (data || []).sort((a: any, b: any) => 
         new Date(b.appointmentDate).getTime() - new Date(a.appointmentDate).getTime()
       );

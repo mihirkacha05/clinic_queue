@@ -19,7 +19,6 @@ export default function DoctorDashboard() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
-  // Modal State
   const [selectedPatient, setSelectedPatient] = useState<QueueItem | null>(null);
   const [showPrescriptionModal, setShowPrescriptionModal] = useState(false);
   const [showReportModal, setShowReportModal] = useState(false);

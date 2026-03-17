@@ -23,7 +23,6 @@ export default function AdminDashboard() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
-  // New user form state
   const [newName, setNewName] = useState("");
   const [newEmail, setNewEmail] = useState("");
   const [newPassword, setNewPassword] = useState("");
@@ -75,14 +74,12 @@ export default function AdminDashboard() {
       });
 
       setCreateSuccess(`Successfully created ${newRole}: ${newName}`);
-      // Clear form
       setNewName("");
       setNewEmail("");
       setNewPassword("");
       setNewPhone("");
       setNewRole("doctor");
       
-      // Refresh list
       loadData();
     } catch (err: any) {
       setCreateError(err.message || "Failed to create user");
